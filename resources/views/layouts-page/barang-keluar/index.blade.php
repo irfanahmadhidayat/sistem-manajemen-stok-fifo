@@ -1,8 +1,7 @@
 @extends('layouts-page.app')
 
-@include('layouts-page.barang-keluar.create')
-
 @section('content')
+    @include('layouts-page.barang-keluar.create')
     <div class="content-wrapper">
         <div class="content-header mx-3">
             <div class="container-fluid">

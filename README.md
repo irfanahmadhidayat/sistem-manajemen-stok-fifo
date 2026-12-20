@@ -48,31 +48,49 @@ Tujuan aplikasi ini adalah membantu mengelola stok barang agar tidak terjadi keh
    ```sh
    git clone https://github.com/[YourGitHub]/[YourRepository].git
    ```
-2. Arahkan folder projek:
+2. Masuk ke folder project:
    ```sh
    cd [YourRepository]
    ```
-3. Install dependencies:
+3. Install dependency PHP:
    ```sh
    composer install
    ```
-4. Copy .env:
+4. Salin file environment:
    ```sh
    cp .env.example .env
    ```
-5. Konfigurasu file `.env`.
+5. Konfigurasi file `.env`, terutama koneksi database. Contoh untuk MySQL:
+
+   Buat database terlebih dahulu (misalnya `sistem_manajemen_stok_fifo`), lalu sesuaikan bagian berikut di `.env`:
+   ```env
+   DB_CONNECTION=mysql
+   DB_HOST=127.0.0.1
+   DB_PORT=3306
+   DB_DATABASE=sistem_manajemen_stok_fifo
+   DB_USERNAME=root
+   DB_PASSWORD=
+   ```
+   > Sesuaikan `DB_DATABASE`, `DB_USERNAME`, dan `DB_PASSWORD` dengan pengaturan MySQL di lokal Anda.
+
 6. Generate application key:
    ```sh
    php artisan key:generate
    ```
-7. Jalankan migrations database:
+7. Buat symbolic link storage (agar gambar barang yang di-upload bisa diakses):
+   ```sh
+   php artisan storage:link
+   ```
+8. Jalankan migrasi dan seeder database:
    ```sh
    php artisan migrate --seed
    ```
-8. Run projek:
+9. Jalankan aplikasi:
    ```sh
    php artisan serve
    ```
+
+   Aplikasi bisa diakses di `http://localhost:8000`.
 
 ---
 

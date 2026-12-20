@@ -1,9 +1,8 @@
 @extends('layouts-page.app')
 
-@include('layouts-page.satuan-barang.create')
-@include('layouts-page.satuan-barang.edit')
-
 @section('content')
+    @include('layouts-page.satuan-barang.create')
+    @include('layouts-page.satuan-barang.edit')
     <div class="content-wrapper">
         <!-- Content Header (Page header) -->
         <div class="content-header mx-3">

@@ -1,10 +1,9 @@
 @extends('layouts-page.app')
 
-@include('layouts-page.barang.create')
-@include('layouts-page.barang.edit')
-@include('layouts-page.barang.show')
-
 @section('content')
+    @include('layouts-page.barang.create')
+    @include('layouts-page.barang.edit')
+    @include('layouts-page.barang.show')
     <div class="content-wrapper">
         <div class="content-header mx-3">
             <div class="container-fluid">
